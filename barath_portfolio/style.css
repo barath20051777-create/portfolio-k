@@ -1,0 +1,28 @@
+:root{--ink:#17283a;--muted:#4d6072;--blue:#1d5fa7;--line:#cbd8e4;--bg:#fbfcfd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 Barlow,Arial,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue);transition:.2s}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding:.8rem max(1rem,calc((100% - 62rem)/2));background:#fff;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;text-decoration:none;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:1rem}nav a{text-decoration:none;color:var(--muted);font-size:.95rem}nav a:hover{color:var(--blue)}
+#menu{display:none}
+main,footer{max-width:62rem;margin:auto;padding:0 1rem}
+.hero{margin:2rem 0;padding:3rem 1.5rem;border:2px solid var(--ink);background:#fff linear-gradient(#e8eff6 1px,transparent 1px) 0 0/100% 24px}
+h1{font-size:clamp(2.6rem,9vw,4.8rem);line-height:1.05;margin:0}
+.hero>p{max-width:34rem;font-size:1.2rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{padding:.6rem 1.2rem;border:2px solid var(--blue);border-radius:4px;background:#fff;text-decoration:none;font-weight:500}
+.main{background:var(--blue);color:#fff}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 10px #1d5fa740}
+section{display:grid;grid-template-columns:14rem 1fr;gap:1.5rem;padding:2.5rem 0;border-top:1px solid var(--line)}
+section>div{min-width:0}h2{margin:0;font-size:1.5rem;line-height:1.25}
+h3{margin:0 0 .3rem;font-size:1.1rem}p{margin:.3rem 0 .6rem}article{margin-bottom:1.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1.2rem}
+.tags li{border:1px solid var(--line);padding:.1rem .7rem;background:#fff}
+footer{padding-block:2rem;color:var(--muted);border-top:1px solid var(--line)}
+.js .reveal{opacity:0;transform:translateY(10px);transition:.5s}.js .reveal.show{opacity:1;transform:none}
+@media(max-width:850px){
+#menu{display:block;font:inherit;border:1px solid var(--line);background:#fff;color:var(--ink);padding:.3rem .9rem;cursor:pointer}
+nav{display:flex;width:100%;flex-direction:column}.js nav{display:none}.js nav.open{display:flex}
+section{grid-template-columns:1fr;gap:1rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
